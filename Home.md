@@ -26,6 +26,6 @@ Communicate with your group across the table or across the world with a tabletop
     - Uses some non-trivial (charting, mapping, payment, etc.) library
     - Has at least 2 end-to-end tests
 
-## Audiences
+## [Audience](#audience)
 
 Role-playing games traditionally played in groups of 4-12 people on a table top.  
