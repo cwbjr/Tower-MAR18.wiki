@@ -5,13 +5,6 @@
 
 Build a full-stack application that interacts with an API.
 
-
-Test 1
-
-Test 2
-
-Test 3
-
 ## Summary
 
 **Tabletop Games**
