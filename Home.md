@@ -32,6 +32,16 @@ Role-playing games traditionally played in groups of 4-12 people on a table top.
 
 ### Front-end
 
-| Pages | Description |
-| ----- | ----------------------------------- |
-| Profile | Create a profile that has a name, character class, <br />character name, the race, an image for a  <br /> avatar and a tagline. |
+> A Dungeon Master (game facilitator) can create a campaign chat that players can join.   
+> Players can create a profile with a character name, character class, race, image for an avatar and a tagline.   
+> Each player can request to join or receive a request to join a campaign chat.   
+> Once a player is in their profile they can update or delete their profile.
+
+### Back-end
+
+| Table | Content |
+| ----- | ------- |
+| Races | Humen, Elf, Dwarf, etc... |
+| Classes | Ranger, Druid, Fighter, etc... |
+| Avatar | Images of each class and a placeholder image if an avatar is not selected. |
+
