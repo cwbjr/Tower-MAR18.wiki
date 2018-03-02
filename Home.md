@@ -23,11 +23,11 @@ Communicate with your group across the table or across the world with a tabletop
 
 Role-playing games traditionally played in groups of 4-12 people on a table top.  
 
-## Technology
+## Technologies
 
 + HTML5 / CSS3      + Knex 
 + Vue.js            + PostgresQL   
 
 ### Front-end
 
-     + 
+     + Profile page
