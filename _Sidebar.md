@@ -6,5 +6,5 @@ i. [Project](#project)
 4. [Technologies](#technologies)
     * [Front-End](#front-end)
     * [Back-End](#back-end)
-5. [Phases](#phases) // Concept; Planning; Implementation; Testing; Launch
+5. [Phases](#phases)
 6. [Future Features](#future-features) 
