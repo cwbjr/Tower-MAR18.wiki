@@ -18,3 +18,7 @@ Communicate with your group across the table or across the world with a tabletop
     - Consumes your API (list, read, update, create, and delete actions)
     - Uses some non-trivial (charting, mapping, payment, etc.) library
     - Has at least 2 end-to-end tests
+
+## Audiences
+
+Role-playing games traditionally played in groups of 4-12 people on a table top.  
