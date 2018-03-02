@@ -48,9 +48,9 @@ Role-playing games traditionally played in groups of 4-12 people on a table top.
 
 ## Future Features
 
-     + Self-format images when dropped in for an avatar on profiles.
-     + Selecting a different skin/background for each profile.
-     + emojis with a theme that matches game.
-     + Game categories (D&D, War Hammer, etc...)
-     + Private chat(s)
-     + Secure channels for each game category.
++ Self-format images when dropped in for an avatar on profiles.
++ Selecting a different skin/background for each profile.
++ emojis with a theme that matches game.
++ Game categories (D&D, War Hammer, etc...)
++ Private chat(s)
++ Secure channels for each game category.
