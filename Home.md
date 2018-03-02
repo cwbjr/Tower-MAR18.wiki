@@ -26,10 +26,10 @@ Role-playing games traditionally played in groups of 4-12 people on a table top.
 
 ## Technologies
 
-+ HTML5 / CSS3 
-+ Vue.js    
-+ Knex
-+ PostgresQL
+| Loc | Tool |
+| ----- | ------- |
+| Front-end | HTML5, CSS3, Vue.js |
+| Back-end | Express, Knex, PostgresQL |
 
 ### Front-end
 
