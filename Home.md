@@ -32,6 +32,7 @@ Role-playing games traditionally played in groups of 4-12 people on a table top.
 
 ### Front-end
 
+| Front-end ||
 | Pages | Description |
 | ----- | ----------------------------------- |
-| Profile | Create a profile that has a name, character class, <br />character name, the race, an image for a  <br /> avatar and a tagline. |                                                                        |
+| Profile | Create a profile that has a name, character class, <br />character name, the race, an image for a  <br /> avatar and a tagline. |
